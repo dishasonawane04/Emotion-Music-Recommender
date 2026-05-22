@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #121212;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000;
+}
+
+.navbar .logo {
+    font-size: 26px;
+    font-weight: 600;
+    color: #1DB954;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: rgb(220, 220, 220);
+    font-weight: 400;
+}
+
+.nav-links a:hover {
+    color: #1DB954;
+}
+
+.btn-login, .btn-logout {
+    border: 1px solid #1DB954;
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+
+.btn-login:hover, .btn-logout:hover {
+    background: #1DB954;
+    color: #000;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 100px;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.hero-text p {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #ccc;
+}
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #1DB954;
+    color: black;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #17a94d;
+}
+
+.spotify-btn a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #1DB954;
+    font-weight: 500;
+}
+
+.hero-image img {
+    width: 420px;
+}
+
+/* FEATURES SECTION */
+.features {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.features h2 {
+    font-size: 36px;
+    color: #1DB954;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 25px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 25px;
+    width: 500px;
+    border-radius: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background: #292929;
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #1DB954;
+}

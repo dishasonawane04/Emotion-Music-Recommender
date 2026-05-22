@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Sign up — EmotionMusic{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <div class="card spotify p-4">
+      <h3>Create account</h3>
+      <p class="small-muted mb-3">Sign up to save history and customize recommendations</p>
+
+      <form method="post">
+        {% csrf_token %}
+        {% if form %}
+          {{ form.as_p }}
+        {% else %}
+          <!-- fallback simple form if you use custom handler -->
+          <div class="mb-2">
+            <label class="form-label">Username</label>
+            <input name="username" class="form-control" required>
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Email</label>
+            <input name="email" class="form-control" type="email">
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Password</label>
+            <input name="password1" class="form-control" type="password" required>
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Confirm password</label>
+            <input name="password2" class="form-control" type="password" required>
+          </div>
+        {% endif %}
+
+        <div class="d-flex gap-2">
+          <button class="btn btn-spotify">Sign up</button>
+          <a href="{% url 'login' %}" class="btn btn-outline-light">Log in</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

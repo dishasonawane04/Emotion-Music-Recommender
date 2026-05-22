@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}History — EmotionMusic{% endblock %}
+
+{% block content %}
+<div class="card spotify p-3">
+  <h3>Your recent detections</h3>
+
+  {% if history %}
+    <div class="list-group mt-3">
+      {% for h in history %}
+        <div class="list-group-item d-flex justify-content-between align-items-center">
+          <div>
+            <strong>{{ h.detected_emotion|capfirst }}</strong>
+            <div class="small-muted">at {{ h.timestamp }}</div>
+          </div>
+          <div>
+            <a class="btn btn-sm btn-spotify" href="{% url 'recommend_music' h.detected_emotion %}">Recommendations</a>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="alert alert-info">You have no saved history yet. Try detecting an emotion.</div>
+  {% endif %}
+</div>
+{% endblock %}

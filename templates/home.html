@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Music Recommender</title>
+
+    <link rel="stylesheet" href="/static/css/home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">🎧 Moodify</div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/detect/">Detect Emotion</a>
+
+            {% if user.is_authenticated %}
+                <a href="/history/">History</a>
+                <a href="/logout/" class="btn-logout">Logout</a>
+            {% else %}
+                <a href="/login/" class="btn-login">Login</a>
+            {% endif %}
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Music that Matches Your Mood</h1>
+            <p>Detect your emotion using AI and get Spotify-powered music recommendations instantly.</p>
+
+            <a href="/detect/" class="btn-primary">🎥 Start Emotion Detection</a>
+
+            <div class="spotify-btn">
+                <a href="/spotify/login/">🔗 Connect Spotify</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsWM4IdcUBxp0FlUTMtKT-QKN1DKOze3yrXQ&s" alt="Music Emotion Illustration">
+
+        </div>
+    </section>
+
+
+    <!-- Features -->
+    <section class="features">
+        <h2>Why Moodify?</h2>
+
+        <div class="feature-grid">
+            <div class="card">
+                <h3>🎭 AI Emotion Detection</h3>
+                <p>We analyze your facial expression using DeepFace.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎵 Smart Music Recommendations</h3>
+                <p>Spotify-based real-time music suggestions that match your feelings.</p>
+            </div>
+
+            <div class="card">
+                <h3>📚 Your History</h3>
+                <p>Track your past emotional states and recommendations.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
